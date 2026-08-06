@@ -1,0 +1,8 @@
+tool: ba-dua
+language: java
+jdk_version: "25"
+technique: "Data Flow Testing"
+classification: "Definition-Use (DU) Pair Coverage"
+target_files: [DuSample.java, DuSampleTest.java]
+run: {command: "bash run_badua.sh"}
+expects: {du_pair_coverage_report_generated: true}
