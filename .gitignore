@@ -1,0 +1,15 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.class
+.DS_Store
+__pycache__/
+*.pyc
+_extract_excel.py
+_dump_excel.py
+_patch_poms.py
+_excel_extract.json
+_gen_metric_docs.py

@@ -1,5 +1,5 @@
 tool: JaCoCo
-version: "0.8.12"
+version: "0.8.14"
 language: java
 jdk_version: "25"
 technique: "Control Flow Testing"

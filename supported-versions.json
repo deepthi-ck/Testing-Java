@@ -1,0 +1,7 @@
+{
+  "repository": "Testing-Java",
+  "source": "https://github.com/testable-platform/Golden_Repo_Lite/tree/java",
+  "excel": "Testable_Language_Version_Matrix_Verbatim_Fixed.xlsx",
+  "supportedJavaVersions": ["8", "11", "17", "21", "25"],
+  "notes": "Every version listed as supported for Java in the Testable language matrix is present as a Java-<N> fixture tree. Tools vary by version according to the Excel; extra Golden Repo fixtures were kept."
+}
